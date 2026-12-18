@@ -312,35 +312,33 @@ Side-by-side comparison of Random Forest Gini importance (left) and Logistic Reg
 
 
 
-Top 10 Clinical Predictors Comparison
+\#### Top 10 Clinical Predictors Comparison
 
 
 
+| Clinical Feature | RF Gini Importance | LR Standardized Coefficient |
 
+| :--- | :---: | :---: |
 
-Clinical Feature	RF Gini Importance	LR Standardized Coefficient
+| \*\*Hemoglobin (g/dL)\*\* | 0.2187 | -1.7338 |
 
-Hemoglobin (g/dL)	0.2187	-1.7338
+| \*\*Packed Cell Volume (%)\*\* | 0.1712 | -1.3694 |
 
-Packed Cell Volume (%)	0.1712	-1.3694
+| \*\*Serum Creatinine (mg/dL)\*\* | 0.1175 | +0.9457 |
 
-Serum Creatinine (mg/dL)	0.1175	+0.9457
+| \*\*Red Blood Cell Count\*\* | 0.1154 | -0.9065 |
 
-Red Blood Cell Count	0.1154	-0.9065
+| \*\*Specific Gravity\*\* | 0.1134 | -1.7052 |
 
-Specific Gravity	0.1134	-1.7052
+| \*\*Hypertension (yes)\*\* | 0.0566 | +1.2508 |
 
-Hypertension (yes)	0.0566	+1.2508
+| \*\*Albumin\*\* | 0.0494 | +1.2166 |
 
-Albumin	0.0494	+1.2166
+| \*\*Diabetes Mellitus (yes)\*\* | 0.0335 | +1.1774 |
 
-Diabetes Mellitus (yes)	0.0335	+1.1774
+| \*\*Blood Glucose Random (mg/dL)\*\* | 0.0249 | +0.7122 |
 
-Blood Glucose Random (mg/dL)	0.0249	+0.7122
-
-Blood Urea (mg/dL)	0.0215	+0.4763
-
-
+| \*\*Blood Urea (mg/dL)\*\* | 0.0215 | +0.4763 |
 
 
 
